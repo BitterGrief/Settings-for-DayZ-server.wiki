@@ -30,6 +30,8 @@ My settings - [https://github.com/BitterGrief/Settings-for-DayZ-server.git](stea
 ◾Items from the Furniture Kits mod [1.0] were not added for Trader
 ◾Spawn of items for HeliCrash is not configured
 ❌
+***
+
 
 <mods - links>
 @CF										[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036%3E)

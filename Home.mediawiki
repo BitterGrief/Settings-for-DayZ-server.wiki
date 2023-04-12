@@ -7,16 +7,16 @@ My settings - https://github.com/BitterGrief/Settings-for-DayZ-server.git
     └📁steamapps
      └📁common
  ⠀   └📁DayZServer
-⠀⠀⠀⠀⠀ ⃒ └📁keys                       ⚠️in DayZserver.zip
-⠀⠀⠀⠀⠀ ⃒ └📁profiles                   ⚠️in DayZserver.zip
-⠀⠀⠀⠀⠀ ⃒ └📁mpmissions
-⠀⠀⠀⠀⠀ ⃒   └📁dayzOffline.chernarusplus
-⠀⠀⠀⠀⠀ ⃒     └📁db
-⠀⠀⠀⠀⠀ ⃒     └📁env
-⠀⠀⠀⠀⠀ ⃒     └📁Gerphelius_Zil-130
-⠀⠀⠀⠀⠀ ⃒     └📁Map_addons
-⠀⠀⠀⠀⠀ ⃒     └📁storage_1
-⠀⠀⠀⠀⠀ ⃒     └📝and other 25 files from the dayzOffline.chernarusplus archive
+      └📁keys                       ⚠️in DayZserver.zip
+⠀⠀⠀⠀⠀ └📁profiles                   ⚠️in DayZserver.zip
+⠀⠀⠀⠀⠀  └📁mpmissions
+⠀⠀⠀⠀ ⠀  └📁dayzOffline.chernarusplus
+⠀⠀⠀⠀⠀    └📁db
+⠀⠀⠀⠀⠀    └📁env
+⠀⠀⠀⠀⠀    └📁Gerphelius_Zil-130
+⠀⠀⠀⠀⠀    └📁Map_addons
+⠀⠀⠀⠀⠀    └📁storage_1
+⠀⠀⠀⠀⠀    └📝and other 25 files from the dayzOffline.chernarusplus archive
 ⠀⠀⠀⠀⠀└💿serverDZ.cfg                ⚠️in DayZserver.zip
 ⠀⠀⠀⠀⠀└📝settings.xml                ⚠️in DayZserver.zip     🟢
 ⠀⠀⠀⠀⠀└📝start.bat                   ⚠️in DayZserver.zip     🟡

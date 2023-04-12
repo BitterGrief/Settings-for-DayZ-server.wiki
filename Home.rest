@@ -1,5 +1,5 @@
 Welcome to the Settings-for-DayZ-server wiki!
-My settings - [https://github.com/BitterGrief/Settings-for-DayZ-server.git](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=https://github.com/BitterGrief/Settings-for-DayZ-server.git)
+My settings - https://github.com/BitterGrief/Settings-for-DayZ-server.git
 📁Local Disk (D:)
 └📁B1
  └📁Games
@@ -32,35 +32,35 @@ My settings - [https://github.com/BitterGrief/Settings-for-DayZ-server.git](stea
 ❌
 
 <mods - links>
-@CF										[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036%3E)
-@Community-Online-Tools					[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768%3E)
-@VPPAdminTools							[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124%3E)
-@VPPNotifications						[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1680673106>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1680673106%3E)
-@VanillaPlusPlusMap						[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1623711988>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1623711988%3E)
-@ZomBerry Admin Tools					[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1582756848>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1582756848%3E)
-@TruckSpeedFix							[<!https://steamcommunity.com/sharedfiles/filedetails/?id=2293907947>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=2293907947%3E)
-@AdminSet								[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1668110203>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1668110203%3E)
-@BuilderItems							[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491%3E)
+@CF										<!https://steamcommunity.com/sharedfiles/filedetails/?id=1559212036>
+@Community-Online-Tools					<!https://steamcommunity.com/sharedfiles/filedetails/?id=1564026768>
+@VPPAdminTools							<!https://steamcommunity.com/sharedfiles/filedetails/?id=1828439124>
+@VPPNotifications						<!https://steamcommunity.com/sharedfiles/filedetails/?id=1680673106>
+@VanillaPlusPlusMap						<!https://steamcommunity.com/sharedfiles/filedetails/?id=1623711988>
+@ZomBerry Admin Tools					<!https://steamcommunity.com/sharedfiles/filedetails/?id=1582756848>
+@TruckSpeedFix							<!https://steamcommunity.com/sharedfiles/filedetails/?id=2293907947>
+@AdminSet								<!https://steamcommunity.com/sharedfiles/filedetails/?id=1668110203>
+@BuilderItems							<!https://steamcommunity.com/sharedfiles/filedetails/?id=1565871491>
 
-@BaseBuildingItemStackandRepair			[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1896597833>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1896597833%3E)
-@Furniture Kits [1.0]					[<!https://steamcommunity.com/sharedfiles/filedetails/?id=2519713465>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=2519713465%3E)
-@BuildAnywhere_v3						[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1854626456>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1854626456%3E)
+@BaseBuildingItemStackandRepair			<!https://steamcommunity.com/sharedfiles/filedetails/?id=1896597833>
+@Furniture Kits [1.0]					<!https://steamcommunity.com/sharedfiles/filedetails/?id=2519713465>
+@BuildAnywhere_v3						<!https://steamcommunity.com/sharedfiles/filedetails/?id=1854626456>
 
-@IRP-Land-Rover-Defender-110			[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1912237302>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1912237302%3E)
-@Gerphelius Zil-130						[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1826872082>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1826872082%3E)
-@Kamaz_Truck							[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1895398348>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1895398348%3E)
+@IRP-Land-Rover-Defender-110			<!https://steamcommunity.com/sharedfiles/filedetails/?id=1912237302>
+@Gerphelius Zil-130						<!https://steamcommunity.com/sharedfiles/filedetails/?id=1826872082>
+@Kamaz_Truck							<!https://steamcommunity.com/sharedfiles/filedetails/?id=1895398348>
 
-@TeddysWeaponPack						[<!https://steamcommunity.com/sharedfiles/filedetails/?id=2202288946>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=2202288946%3E)
-@SQUAD MSF-C							[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1583941197>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1583941197%3E)
+@TeddysWeaponPack						<!https://steamcommunity.com/sharedfiles/filedetails/?id=2202288946>
+@SQUAD MSF-C							<!https://steamcommunity.com/sharedfiles/filedetails/?id=1583941197>
 
-@GoreZ									[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1648967877>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1648967877%3E)
-@Airdrop-Upgraded						[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790%3E)
-@ToxicZone								[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1752669393>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1752669393%3E)
-@Trader									[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260%3E)
-@CJ187-MoreCrashsites					[<!https://steamcommunity.com/sharedfiles/filedetails/?id=2192420336>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=2192420336%3E)
+@GoreZ									<!https://steamcommunity.com/sharedfiles/filedetails/?id=1648967877>
+@Airdrop-Upgraded						<!https://steamcommunity.com/sharedfiles/filedetails/?id=1870524790>
+@ToxicZone								<!https://steamcommunity.com/sharedfiles/filedetails/?id=1752669393>
+@Trader									<!https://steamcommunity.com/sharedfiles/filedetails/?id=1590841260>
+@CJ187-MoreCrashsites					<!https://steamcommunity.com/sharedfiles/filedetails/?id=2192420336>
 
-@Dark_Bear								[<!https://steamcommunity.com/sharedfiles/filedetails/?id=2022172349>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=2022172349%3E)
+@Dark_Bear								<!https://steamcommunity.com/sharedfiles/filedetails/?id=2022172349>
 
-@Balota Nostalgia						[<!https://steamcommunity.com/sharedfiles/filedetails/?id=1870300200>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=1870300200%3E)
-@NEAF_Quarantine_Z						[<!https://steamcommunity.com/sharedfiles/filedetails/?id=2216639904>](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=http://%3C!https://steamcommunity.com/sharedfiles/filedetails/?id=2216639904%3E)
-</>
+@Balota Nostalgia						<!https://steamcommunity.com/sharedfiles/filedetails/?id=1870300200>
+@NEAF_Quarantine_Z						<!https://steamcommunity.com/sharedfiles/filedetails/?id=2216639904>
+</> 

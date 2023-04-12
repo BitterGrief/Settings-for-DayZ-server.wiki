@@ -1,4 +1,5 @@
 Welcome to the Settings-for-DayZ-server wiki!
+
 My settings - [https://github.com/BitterGrief/Settings-for-DayZ-server.git](steam://openurl_external/https://steamcommunity.com/linkfilter/?url=https://github.com/BitterGrief/Settings-for-DayZ-server.git)
 📁Local Disk (D:)
 └📁B1
